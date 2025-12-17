@@ -1,0 +1,14 @@
+#admin-dashboard{
+    max-height: 100dvh!important;
+    min-height: 100dvh!important;
+
+}
+
+#admin-dashboard .menus li a.active {
+    color: chartreuse!important;
+}
+
+/* #admin-dashboard #desktop-sidebar li a.active {
+    color: chartreuse!important;
+} */
+

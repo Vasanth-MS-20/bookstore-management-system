@@ -1,0 +1,25 @@
+#navbar a{
+    color: whitesmoke;
+}
+
+#navbar a:hover{
+    text-decoration: underline;
+}
+
+#navbar a.active{
+    color: chartreuse
+}
+
+#navbar .dropdown a{
+    color: black
+}
+
+#navbar .dropdown .dropdown-menu a:active{
+    background: white!important;
+    color: black!important;
+}
+
+#navbar .dropdown .dropdown-menu a.active{
+    background: #333!important;
+    color: white!important;
+}

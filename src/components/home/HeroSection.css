@@ -1,0 +1,7 @@
+#hero-section {
+    background-image: url('/public/assets/images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100dvh;
+    width: 100%;
+}
